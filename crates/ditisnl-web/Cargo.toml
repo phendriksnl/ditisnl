@@ -1,0 +1,23 @@
+[package]
+name = "ditisnl-web"
+version = "0.1.0"
+edition = "2021"
+description = "ditisnl: actix-web API + SurrealDB + live-WebSocket + egui/WASM-frontend"
+license = "MIT"
+
+[dependencies]
+ditisnl-model = { path = "../ditisnl-model" }
+p2000-model = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+actix-files = "0.6"
+actix-web = { version = "4", default-features = false, features = ["macros", "compress-gzip"] }
+actix-ws = "0.3"
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+clap = { version = "4", features = ["derive", "env"] }
+futures-util = "0.3"
+surrealdb = { version = "3.3", default-features = false, features = ["protocol-ws"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "signal"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }

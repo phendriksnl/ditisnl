@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#14321e">
+  <title>ditisnl</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #14321e; color: #ddd; font-family: system-ui, sans-serif; }
+    canvas#ditisnl { position: absolute; inset: 0; width: 100%; height: 100%; outline: none; }
+    #laden { position: absolute; inset: 0; display: grid; place-items: center; }
+  </style>
+</head>
+<body>
+  <canvas id="ditisnl"></canvas>
+  <div id="laden"><p>ditisnl laden…</p></div>
+  <script type="module">
+    import init from "./ditisnl-ui.js";
+    init({ module_or_path: "./ditisnl-ui_bg.wasm" });
+  </script>
+</body>
+</html>
